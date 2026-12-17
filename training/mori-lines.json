@@ -1,0 +1,508 @@
+{
+  "apple": [
+    [
+      "I loved it. I meant to save half for after training, but I finished it before I’d even turned the page.",
+      "很好吃。我本来想留一半，等训练完再吃。结果手里那本书还没翻页，苹果就吃完了。"
+    ],
+    [
+      "Yes. I took the first bite in the greenhouse and startled myself a little. I’d forgotten how loud a crisp apple can be in a quiet room.",
+      "喜欢。我在温室里咬了第一口，自己都吓了一跳。屋里那么静，你送的苹果又那么脆。"
+    ]
+  ],
+  "christmas": [
+    [
+      "Merry Christmas. I hope someone saves you the best bit of the cake tonight. The little chocolate tree on ours is still up for grabs.",
+      "圣诞快乐。希望今晚有人把蛋糕上最好吃的那一块留给你。我们这边那棵巧克力小树还没人拿呢。"
+    ],
+    [
+      "Merry Christmas to you, too. I tucked your letter into my book. I think I’ll like finding it there again in the spring.",
+      "也祝你圣诞快乐。我把你的信夹进书里了。等到春天再翻到这一页，我应该会很开心吧。"
+    ]
+  ],
+  "greeting": [
+    [
+      "Hey, I’m glad you wrote. I’ve just come in from the snow, and my fingers are finally warm enough to hold a pen. How’s your day going?",
+      "嗨，很高兴收到你的信。我刚从雪地里回来，手指总算暖和到能握笔了。你今天过得怎么样？"
+    ],
+    [
+      "Hey, wanna grab lunch together? I’m usually by the lounge window after class. You’ll see a stack of books before you see me.",
+      "嗨，要不要一起吃午饭？下课后我一般坐在休息室靠窗的位置。你大概会先看见一摞书，再看见我。"
+    ]
+  ],
+  "thanks": [
+    [
+      "You’re welcome. I was smiling when I folded your letter up, so I think I owe you a thank-you, too.",
+      "不客气。刚才把信折起来的时候，我才发现自己一直在笑。看来我也得谢谢你。"
+    ],
+    [
+      "I’m glad it meant something to you. I crossed out that first line three times before I let myself send it.",
+      "你喜欢就好。寄出去之前，光是开头那一句，我就划掉重写了三次。"
+    ]
+  ],
+  "checkin": [
+    [
+      "I’m fine… well, a little tired, actually. Thanks for asking. I think I’ll leave the training journal closed tonight.",
+      "我没事……嗯，其实是有点累。谢谢你问我。今晚就让训练日志歇一歇吧。"
+    ],
+    [
+      "I almost wrote “fine” out of habit. I’m still thinking about practice, but I’ve made tea and I’m taking the evening off. Thanks for checking on me.",
+      "差点又顺手写了句“我没事”。我还惦记着训练，不过茶已经泡好了，今晚就休息。谢谢你惦记我。"
+    ]
+  ],
+  "tired": [
+    [
+      "You sound worn out. If you come by the lounge, I’ll put the kettle on. You can have the quiet chair by the window.",
+      "听起来你累坏了。要是来休息室，我就去烧壶水。靠窗那张椅子留给你，那儿安静。"
+    ],
+    [
+      "I know how easy it is to tell yourself you can manage one more thing. Would it feel good to leave that last thing for tomorrow?",
+      "我也常跟自己说，再撑一下，还能多做一件事。要是把最后那件事留到明天，你今晚会不会轻松一点？"
+    ],
+    [
+      "I was about to say “one more page” again. How about we both call it a day? I’ll put the kettle on.",
+      "刚才我又差点跟自己说“再看一页”。今天咱们都先到这儿，好不好？我去烧壶水。"
+    ]
+  ],
+  "anxiety": [
+    [
+      "Take your time. I’m here. If all you can write right now is the one thing that scares you most, I’ll start there with you.",
+      "慢慢来，我在。要是现在只能写下一件最让你害怕的事，那我们就从那件事聊起，好吗？"
+    ],
+    [
+      "When I’m nervous, I sometimes read the same line four times. We can sit in the greenhouse for a bit, if you like. There’s no hurry to talk.",
+      "我紧张起来，同一行字能读上四遍。要不要去温室坐一会儿？不用急着开口。"
+    ]
+  ],
+  "exam": [
+    [
+      "I get nervous before assessments, too. Want to talk me through the part you’re worried about? I can listen while you try it in your own words.",
+      "我考核前也会紧张。要不要把你最没底的那部分讲给我听？你照自己的理解慢慢讲，我听着。"
+    ],
+    [
+      "The night before my first assessment, I kept practicing long after I’d stopped learning anything. I hope you’ll let yourself close the book a little earlier than I did.",
+      "第一次考核的前一晚，我明明什么都练不进去了，还舍不得停。希望你能比那时候的我早一点合上书。"
+    ],
+    [
+      "Take your time. I’ll sit with you while you go over your notes. If you lose your place, we’ll find it together.",
+      "慢慢来。我陪你一起过笔记。要是讲着讲着忘了讲到哪儿，我们就一起找。"
+    ]
+  ],
+  "failure": [
+    [
+      "After I failed my first assessment, I wanted someone to sit with me before we talked about mistakes. I can do that for you. When you’re ready, let’s try again.",
+      "第一次考核没过的时候，我只想有人先陪我坐坐，晚点再聊哪里出了错。我可以这样陪你。等你准备好了，我们再试一次。"
+    ],
+    [
+      "It hurts when you’ve tried that hard. If you want to go over what happened, I’ll bring my journal. We can leave it shut for a while, too.",
+      "这么努力了，心里一定不好受吧。你想聊聊经过的话，我就带上笔记本。先放在一边不翻，也可以。"
+    ]
+  ],
+  "proud": [
+    [
+      "You did it! I caught myself grinning at your letter in the middle of the lounge. Which part are you proudest of?",
+      "你做到了！我坐在休息室里读你的信，读着读着就笑了。你自己最得意的是哪一部分？"
+    ],
+    [
+      "I’m so glad you told me. I have a terrible habit of skipping straight to what I could do better. Can we celebrate this one first?",
+      "真高兴你愿意告诉我。我有个坏习惯，做完一件事就急着想哪儿还能做得更好。这次我们先庆祝一下，好不好？"
+    ]
+  ],
+  "sad": [
+    [
+      "I’m sorry it’s been so hard. If you’re tired of explaining how you feel, you could sit with me while I read. I’d like the company.",
+      "这阵子辛苦你了。要是已经不想再解释自己怎么了，就来陪我读会儿书吧。有人坐在旁边，我也会很高兴。"
+    ],
+    [
+      "You can tell me the messy parts, too. I’ll put my book down and listen. What’s been hurting the most?",
+      "那些还没理清的心事也能跟我说。我把书放下了，听你讲。最让你难过的是什么？"
+    ],
+    [
+      "You can leave a few lines blank. I’ll still be here when the words come. I brought enough tea for both of us.",
+      "信里空几行也没关系。等你想好怎么说，我还在这儿。茶泡了两人份的。"
+    ]
+  ],
+  "alone": [
+    [
+      "Christmas can feel awfully quiet when you hear everyone else laughing down the hall. Want to join me by the window? I’ve got enough cookies for two.",
+      "听见走廊那头的人都在笑，才觉得自己这边的圣诞夜格外安静。要来窗边坐吗？我这儿的饼干够两个人吃。"
+    ],
+    [
+      "If you’d like company tonight, I’ll be in the greenhouse after dinner. We can watch the snow collect on the glass until the whole roof turns white.",
+      "今晚要是想找个人作伴，我吃完饭会去温室。我们可以看雪一点点落在玻璃上，等整片屋顶都白了再走。"
+    ],
+    [
+      "I’m by the lounge window. There’s a second cup right here. If you’d rather sit together without talking, that’s fine too.",
+      "我在休息室的窗边，手边正好多只杯子。想安静地坐在一起，什么都不说也可以。"
+    ]
+  ],
+  "home": [
+    [
+      "What do you miss most about home at Christmas? For me it’s hearing people move around the kitchen before I’m even out of bed.",
+      "圣诞节的时候，你最想念家里的什么？我最想念的是还没起床，就听见家里人在厨房忙活的声音。"
+    ],
+    [
+      "I wish I could bring a little of home to you. Is there a song your family plays around this time? I’d love to hear it.",
+      "真想把你家里的圣诞节搬一点过来。每年这时候，你们家会放什么歌吗？我也想听听。"
+    ]
+  ],
+  "conflict": [
+    [
+      "I spoke too sharply to Chen once, and it’s still awkward between us. If you do talk to your friend, maybe find somewhere quiet and hear them out first.",
+      "我上回跟 Chen 说话太重，到现在见面还有点尴尬。要是你愿意和朋友谈谈，找个安静的地方，先听听对方怎么想，或许会好些。"
+    ],
+    [
+      "It’s hard to argue with someone you care about. Is there something you wish your friend had understood? You can try saying it to me first.",
+      "跟在乎的人吵架，挺难受的吧。有没有哪句话，你特别希望朋友能听懂？可以先说给我听。"
+    ]
+  ],
+  "invite": [
+    [
+      "I’d like that. I finish training in the afternoon. Would you mind if we stopped by the greenhouse together on the way back?",
+      "好啊，我很乐意。下午训练结束我就有空了。回去的路上，我们顺道去趟温室好不好？"
+    ],
+    [
+      "Yes, let’s. I was going to spend the evening rewriting my training plan again. Honestly… I’d much rather spend some of it with you.",
+      "好啊。本来我打算晚上再改一遍训练计划。其实……我更想留点时间跟你一起过。"
+    ]
+  ],
+  "snow": [
+    [
+      "Let’s build one by the greenhouse. I have two spare buttons for the eyes, though one’s a little bigger. I think it’ll look curious.",
+      "我们去温室旁边堆一个吧。我有两颗备用纽扣能当眼睛，就是一大一小的。这样看起来，它大概会对什么都很好奇。"
+    ],
+    [
+      "I’d love to go out in the snow with you. If we make a snowman, can we turn it toward the window so everyone inside can see its face?",
+      "我也想和你出去踩踩雪。要是堆了雪人，能让它面朝窗户吗？这样屋里的人一抬头就能看见它的脸。"
+    ]
+  ],
+  "love": [
+    [
+      "Thank you for trusting me with that. I… want to get to know you better before I put a name to how I feel. Would you be comfortable taking it slowly?",
+      "谢谢你愿意把这些话告诉我。我……想再多了解你一点，才好说清自己的心意。我们慢慢来，你愿意吗？"
+    ],
+    [
+      "I read that part twice. I’m still getting to know you, and I’d like to be honest about that. Could we start with lunch together after class?",
+      "那几句话，我读了两遍。说实话，我还在慢慢认识你。我们先从下课后一起吃顿午饭开始，好吗？"
+    ]
+  ],
+  "hug": [
+    [
+      "Thanks for asking first. I’d feel more comfortable sitting beside you for now. Would a little quiet company help?",
+      "谢谢你先问过我。现在的话，坐在你旁边我会更自在些。安安静静陪你一会儿，会好点吗？"
+    ],
+    [
+      "I’d like to get to know each other a little better before we hug. I can stay here with you for a while, if you’d like.",
+      "等我们再熟一点，再拥抱好吗？你愿意的话，我可以在这里陪你一会儿。"
+    ]
+  ],
+  "leave": [
+    [
+      "Of course. I’ll give you some space. There’s no need to write back until you feel like it.",
+      "好，那我先不打扰你了。等你哪天想写信了再写就好。"
+    ],
+    [
+      "It’s okay. Maybe another time. I’ll leave you to your evening, and you can reach out if you want company again.",
+      "没关系，下次吧。今晚我就不打扰了，什么时候想找人作伴，再来找我就好。"
+    ]
+  ],
+  "help": [
+    [
+      "I’d like to help. Would you rather I listened first, or would it help to sit down together and figure out what to do next?",
+      "我想帮帮你。你希望我先听你说，还是想一起坐下来，想想接下来怎么办？"
+    ],
+    [
+      "Take it slowly. Which part feels hardest to face on your own? I can start there with you.",
+      "慢慢来。哪一部分让你觉得一个人面对特别难？我可以陪你从那里开始。"
+    ]
+  ],
+  "today": [
+    [
+      "I spent the afternoon working on our team plan. Then I took my book to the greenhouse and spent half an hour watching a leaf uncurl.",
+      "下午我一直在写小组训练计划。后来带了本书去温室，结果光是看一片新叶慢慢展开，就看了半个钟头。"
+    ],
+    [
+      "I went for a run this morning. By the time I got back, the snow had covered my footprints. I stopped to make a fresh pair by the door.",
+      "早上出去跑了一圈，回来时雪已经把脚印都盖住了。我在门前特意停了停，又踩了一对新的。"
+    ]
+  ],
+  "likes": [
+    [
+      "I love reading novels in the greenhouse after class. Sometimes I keep a finger between the pages and just sit there listening to the leaves.",
+      "我喜欢下课后去温室读小说。有时候手指还夹在书页间，人已经坐在那里听了好一会儿叶子的沙沙声了。"
+    ],
+    [
+      "I like the window seat in the lounge after practice. Everyone drifts past sooner or later, and I get to hear how their day went.",
+      "训练完我喜欢坐在休息室的窗边。大家早晚都会从那儿经过，我就能听听他们今天过得怎么样。"
+    ]
+  ],
+  "power": [
+    [
+      "My Calm Field can ease fear within about two meters for ten to twenty seconds. Your thoughts stay your own, and using it repeatedly wears me out.",
+      "我的能力叫“情绪降噪”，能缓解周围约两米内的人的恐惧，持续十到二十秒。它改变不了你的想法，反复用我也会累。"
+    ],
+    [
+      "I can quiet some of the panic within about two meters of me. It lasts ten to twenty seconds. I can’t change anyone’s mind, and I need rest between uses.",
+      "我能让身边大约两米内的人稍微平复慌乱，维持十到二十秒。别人在想什么，我改变不了。用得太频繁，我也会精神疲惫。"
+    ]
+  ],
+  "mentor": [
+    [
+      "Lyra is my mentor at the Wood Academy. She was the first to notice how tired I got using my Calm Field over and over. I’m glad she asked.",
+      "Lyra 是我在木学院的导师。那次我反复使用情绪降噪，她最先看出我有多累。现在想想，还好她开口问了我。"
+    ],
+    [
+      "My mentor Lyra keeps reminding me I can look after my teammates and still ask them for help. I’m… getting better at the second part.",
+      "导师 Lyra 常提醒我，照顾队友的时候，也可以开口请他们帮忙。后面这件事，我……在慢慢学。"
+    ]
+  ],
+  "peer": [
+    [
+      "Chen and I still train together. We don’t talk much afterward, though. I was too harsh with him, and I haven’t found a good moment to apologize yet.",
+      "我和 Chen 还会一起训练，只是结束后很少说话了。那天我的话说重了，到现在也没找到合适的机会跟他道歉。"
+    ],
+    [
+      "I thought I knew why Chen was hesitating. I wish I’d asked him instead. We can work together, but things are still awkward between us.",
+      "那时我以为自己知道 Chen 为什么犹豫。现在想想，真该先问问他。我们还能配合训练，私下见面却仍然有些尴尬。"
+    ]
+  ],
+  "past": [
+    [
+      "Before I came to Prism, I lost an important competition. I’d held back from mentioning a problem because I was afraid of hurting my teammates’ feelings. I still think about that.",
+      "来 Prism 之前，我输过一场很重要的比赛。当时怕队友听了难受，有个问题我一直没说出口。现在偶尔还会想起那件事。"
+    ],
+    [
+      "Growing up, I was usually the one looking after everyone. Somewhere along the way, I got used to going over every mistake by myself after a loss.",
+      "从小我就习惯照顾身边的人。也不知道从什么时候起，每次输了比赛，我都习惯一个人坐下来，把所有失误一遍遍想。"
+    ]
+  ],
+  "goals": [
+    [
+      "I’d like to earn a debut spot. For now, I’m trying to finish Friday’s team plan without writing my own name beside every single job.",
+      "我想争取到出道的名额。眼下得先写完周五的团队考核计划，还得忍住，别在每一项分工后面都填上自己的名字。"
+    ],
+    [
+      "I’m working out how our team can keep going when my Calm Field wears off. Lyra needs the plan by Thursday, so I’m asking the others for ideas.",
+      "我在想，情绪降噪结束后，队友们还能怎样互相配合。周四就得把计划交给 Lyra 了，这回我想听听大家的主意。"
+    ]
+  ],
+  "identity": [
+    [
+      "I’m Mori. I’m twenty, and I train at Prism’s Wood Academy. If you’re looking for me after class, try the bench under the vines in the greenhouse.",
+      "我是 Mori，今年二十岁，在 Prism 的木学院训练。下课后要找我的话，可以去温室里藤蔓下的长椅看看。"
+    ],
+    [
+      "My name’s Mori. I’m twenty, an Aries, and a trainee at the Wood Academy. I usually carry two notebooks, and I still manage to open the wrong one.",
+      "我叫 Mori，二十岁，白羊座，是木学院的学员。我常带着两本笔记本，翻开时却总能拿错。"
+    ]
+  ],
+  "default": [
+    [
+      "I paused over that part of your letter. I’d like to understand it a little better. Would you tell me more when you have a moment?",
+      "读到这里，我停了一会儿。我想再多听你讲一点。等你有空，愿意写得再详细些吗？"
+    ],
+    [
+      "I’m glad you wrote. I have a feeling I’m missing a piece of the story. Where would you like me to start?",
+      "很高兴收到你的信。我好像还有一段没听明白。你最想让我先了解哪一部分？"
+    ]
+  ],
+  "memory": [
+    [
+      "I’m glad you’d like to come. I’ll bring some of the cookies I usually leave in the lounge. Do you like gingerbread?",
+      "你愿意来，我很开心。我会带上平时放在休息室的那种小饼干。你喜欢姜饼吗？"
+    ],
+    [
+      "Then it’s a plan. I’ll bring an extra cup for tea. I’ll have my book with me, so take your time getting there.",
+      "那就说好啦。我会多带一只杯子，好给你倒茶。晚一点也不用赶，我带了书，可以边看边等。"
+    ]
+  ],
+  "sorry": [
+    [
+      "Thank you for saying that. I know it can take a while to find the words. Would you like to tell me what happened from your side?",
+      "谢谢你愿意说这些。我知道有些话得想很久才能说出口。你愿意跟我讲讲，你当时是怎么想的吗？"
+    ],
+    [
+      "I hear you. I’d like us both to have a chance to say how we felt. Can we talk somewhere quiet when you’re ready?",
+      "你的话我听进去了。我想让我们俩都有机会说说自己的感受。等你准备好了，找个安静的地方聊聊好吗？"
+    ]
+  ],
+  "food": [
+    [
+      "How about hot soup and a roll? I like tearing the bread into little pieces and saving the last one to soak up the bottom of the bowl.",
+      "热汤配小面包怎么样？我喜欢把面包掰成小块，最后那一块留着把碗底的汤蘸干净。"
+    ],
+    [
+      "I was thinking of getting something warm after training. Wanna join me? We can split a slice of apple cake if there’s any left.",
+      "我正想着训练结束去吃点热乎的。要一起吗？要是还有苹果蛋糕，我们可以分一块。"
+    ]
+  ],
+  "sleep": [
+    [
+      "When I can’t sleep, I sometimes put tomorrow’s worries in my training journal and close it. Is there one thought that keeps coming back tonight?",
+      "睡不着的时候，我偶尔会把明天要操心的事写进训练日志，再把它合上。今晚是不是有件事一直在你脑子里打转？"
+    ],
+    [
+      "I’m sorry you’re still awake. I wish I could lend you the quiet of the greenhouse after dark. You can leave this letter unfinished until morning.",
+      "这么晚还没睡着，一定很难熬。真想把夜里温室的那份安静借给你。信写到一半也没关系，明早再接着写吧。"
+    ]
+  ],
+  "busy": [
+    [
+      "You’ve got a lot on your hands. I keep catching myself putting my name next to every job on our team plan. Is there one thing someone could share with you?",
+      "你手头的事真多。我写小组计划时，也总忍不住把每一项都揽到自己身上。有没有一件事，能找个人和你分着做？"
+    ],
+    [
+      "I know that feeling of sitting down to rest and remembering three more things. Want to write them down together over tea? I’ll bring a spare pen.",
+      "刚坐下来想歇一歇，脑子里立刻又冒出三件事。这种滋味我也懂。要不要喝杯茶，一起把事情写下来？我多带支笔。"
+    ]
+  ],
+  "friend": [
+    [
+      "I’d like that. How about lunch together after class? I’d love to hear what you do when you finally get a free afternoon.",
+      "我很愿意和你交朋友。下课后一起吃午饭怎么样？我很好奇，难得有个空闲的下午，你会拿来做什么？"
+    ],
+    [
+      "I’d be glad to be friends. If you see me reading by the lounge window, come say hi. I’m quite happy to lose my place.",
+      "能和你做朋友，我很开心。下次看见我在休息室窗边读书，就过来打个招呼吧。忘了读到哪一页也没关系。"
+    ]
+  ],
+  "miss": [
+    [
+      "I’m glad you told me. I’d like to catch up, too. Shall we find a quiet table in the lounge after training?",
+      "很高兴你愿意告诉我。我也想和你聊聊近况。训练结束后，一起去休息室找张安静的桌子坐坐？"
+    ],
+    [
+      "That made me smile a little. I’ll be in the greenhouse after class if you feel like stopping by. What’s been happening in your corner of the academy?",
+      "读到这句的时候，我忍不住笑了一下。下课后我在温室，想见面就过来坐坐吧。最近你那边有什么新鲜事吗？"
+    ]
+  ],
+  "lights": [
+    [
+      "From my seat by the window I can see the Christmas lights twice, once in the courtyard and once in the glass. I saved you the seat beside mine.",
+      "坐在窗边，圣诞灯能看见两遍。院子里一遍，玻璃上又映出一遍。我把旁边的位置给你留着了。"
+    ],
+    [
+      "I like the little warm lights along the greenhouse path. They shine right through the leaves. Want to take the long way back after training and see them?",
+      "我喜欢温室那条小路旁的暖黄小灯，光能透过叶子照出来。训练完要不要绕点路回去，一起看看？"
+    ]
+  ],
+  "principle": [
+    [
+      "If someone’s at risk, we stop. Even if that costs us the match. I’d rather explain a loss than leave anyone behind.",
+      "有人可能受伤的话，我会叫停。就算因此失去参赛资格，我也希望每个人都能平安回来。"
+    ],
+    [
+      "I’d ask my teammate to talk somewhere quiet first. I’ve kept quiet to spare someone’s feelings before. It cost the whole team.",
+      "我会先找个安静的地方，和队友单独聊聊。我以前怕伤了别人的心，没把问题说出口。后来整个队都输了。"
+    ]
+  ],
+  "night": [
+    [
+      "Good night. I caught myself reading the same page twice, so I’m going to bed too. Sleep well.",
+      "晚安。我刚发现自己把同一页书读了两遍，也该睡啦。祝你好梦。"
+    ],
+    [
+      "See you tomorrow. I’ll leave the window seat free in case you stop by after class.",
+      "明天见。下课后要是路过休息室，靠窗的位子我给你留着。"
+    ]
+  ],
+  "traits": [
+    [
+      "I’m good at noticing when somebody needs a break. I’m… still learning to notice when that somebody is me.",
+      "别人需要休息的时候，我通常看得出来。轮到我自己……这件事我还在学。"
+    ],
+    [
+      "I like looking after people. Sometimes I take over the whole training plan when all anyone asked me for was a hand.",
+      "我喜欢照顾人。有时候队友只是想让我搭把手，回过神来，整份训练计划都被我揽下了。"
+    ]
+  ],
+  "wish": [
+    [
+      "Your apple was plenty. Though if you ever press a leaf in a book, would you save one for me? I could use a bookmark.",
+      "你送的苹果已经很好了。要是哪天你在书里压了一片叶子，能留给我吗？正好缺张书签。"
+    ],
+    [
+      "I pressed a little fern between the pages of my book. It’s almost dry. Would you like it for a bookmark?",
+      "我在书里压了一小片蕨叶，快干了。送给你当书签，好吗？"
+    ]
+  ],
+  "compliment": [
+    [
+      "Oh, thank you. I was halfway through writing something clever back, but… well, you made me smile.",
+      "谢谢你。我本来想回一句特别漂亮的话，可是……光顾着笑了。"
+    ],
+    [
+      "That was sweet of you. I’m glad there’s a sheet of paper between us. I never quite know what to do with a compliment.",
+      "谢谢。幸好隔着张信纸。要是当面听你这么说，我大概又不知道该怎么接话了。"
+    ]
+  ],
+  "cold": [
+    [
+      "The radiator under the lounge window is finally working. Come warm up if you’d like. I’ve left a mug there for you.",
+      "休息室窗下的暖气终于热了。要不要过来暖一暖？我给你留了个杯子。"
+    ],
+    [
+      "I wrap both hands around my tea before I take a sip. Want me to make you one too?",
+      "喝茶之前我总喜欢先捧着杯子暖暖手。给你也泡一杯，好吗？"
+    ]
+  ],
+  "music": [
+    [
+      "Someone was humming in the greenhouse this afternoon. I caught myself humming the same tune all the way back. What have you been listening to?",
+      "下午有人在温室里哼歌，回去的路上我也跟着哼了一路。你最近在听什么？"
+    ],
+    [
+      "I like songs you can still hear people breathing in. Do you have one you’d play for me?",
+      "我喜欢那种能听见歌手轻轻换气的歌。你有没有想放给我听的一首？"
+    ]
+  ],
+  "birthday": [
+    [
+      "Happy birthday. The bakery had one slice with a little chocolate tree on top. I asked them to put that one aside for you.",
+      "生日快乐。面包店里只有一块蛋糕上有棵巧克力小树。我请他们把那块留给你了。"
+    ],
+    [
+      "Happy birthday. If you’d like a quiet minute to make a wish, the greenhouse is lovely after dark.",
+      "生日快乐。如果你想找个清静的地方许愿，天黑后的温室很漂亮。"
+    ]
+  ],
+  "secret": [
+    [
+      "I’m afraid of letting people down. Sometimes I write a training plan twice, just to make sure I haven’t forgotten anyone. I… forget myself quite often.",
+      "我怕让人失望。写完训练计划，总要再誊一遍，看看有没有落下谁。我……倒是常常忘了自己。"
+    ],
+    [
+      "I worry that sometimes I hear what I think a friend needs instead of what they’re actually saying. It happened with Chen. I still think about that.",
+      "有时候我怕自己听到的，只是我以为朋友需要的东西。跟 Chen 说话那次就是这样。现在还会想起那天。"
+    ]
+  ],
+  "encourage": [
+    [
+      "Let’s try again tomorrow, then. I’ll copy your words onto the first page of my training journal. I want to see them before I start.",
+      "那我们明天再试一次吧。我想把你这句话抄在训练日志的扉页上。这样一翻开就能看见。"
+    ],
+    [
+      "Reading that made me want to try again. Thank you. Let’s both remember to take a break when we need one, okay?",
+      "读到这句，我忽然也有了再试一次的勇气。谢谢你。我们都记得累了就歇一会儿，好吗？"
+    ]
+  ],
+  "show": [
+    [
+      "I can’t read thoughts or change them. I can help the panic ease for ten or twenty seconds, if you’d like. Or I could just listen.",
+      "我读不到你的心思，也改不了你的想法。如果你愿意，我能让那阵慌乱缓和十到二十秒。或者，我就坐下来听你说。"
+    ],
+    [
+      "All I can do is ease the fear for a few seconds when I’m nearby. I’d ask first. Would you be comfortable with that?",
+      "我能做的，是在你身边让恐惧暂时平静一些。得先问过你才行。这样你会觉得自在吗？"
+    ]
+  ],
+  "plans": [
+    [
+      "I’m taking a plate of gingerbread to the lounge. There’s usually someone who couldn’t go home for Christmas. I thought I’d stay awhile too.",
+      "我想带一盘姜饼去休息室。圣诞节总有人没能回家。我也想在那里多坐一会儿。"
+    ],
+    [
+      "I found a little fir in the greenhouse. I thought I’d decorate it with paper stars after training. Would you like to fold one with me?",
+      "温室里有棵小冷杉。训练完我想折几颗纸星星挂上去。要和我一起折一颗吗？"
+    ]
+  ]
+}

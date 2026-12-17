@@ -1,0 +1,508 @@
+{
+  "apple": [
+    [
+      "Yeah. Crisp enough to hear over the fan in the repair room. Good pick.",
+      "嗯。修理室风扇那么响，都盖不住我咬那一口的声音。挺会挑。"
+    ],
+    [
+      "You want a review? I ate it down to the stem. That answer your question?",
+      "还要我写个评价？就剩个苹果把儿了。你说呢？"
+    ]
+  ],
+  "christmas": [
+    [
+      "Merry Christmas. Look up at the repair room window tonight. I got the whole string of lights working.",
+      "圣诞快乐。今晚抬头看看修理室的窗户。那串灯我全修好了。"
+    ],
+    [
+      "Merry Christmas. I’m calling off my last lap. Even I want to see them light the tree.",
+      "圣诞快乐。最后一圈不跑了。我也想去看圣诞树亮灯。"
+    ]
+  ],
+  "greeting": [
+    [
+      "You caught me between laps. What’s up? I’ve got a minute.",
+      "你还挺会挑时候，我刚跑完一圈。怎么了？有空，讲吧。"
+    ],
+    [
+      "Sorry about the grease on the paper. Just put the tools down. How’s it going?",
+      "纸上蹭了点机油，抱歉。刚放下工具。最近怎么样？"
+    ]
+  ],
+  "thanks": [
+    [
+      "You already gave me an apple. We’re even. And yeah, I’m glad you wrote.",
+      "你都送我苹果了，扯平。还有，收到你的信，我挺高兴的。"
+    ],
+    [
+      "Anytime. Just do me a favor and tell me sooner next time.",
+      "小事。下次帮我个忙，早点跟我说。"
+    ]
+  ],
+  "checkin": [
+    [
+      "Give me a break. I ate, and I’m heading in early tonight. Thanks for asking.",
+      "行了，饭吃过了，今晚也打算早点回去。谢了，还惦记着我。"
+    ],
+    [
+      "A little sore. I was going to run another lap. Fine, I’ll walk back instead.",
+      "腿有点酸。本来还想再跑一圈。行吧，走回去算了。"
+    ]
+  ],
+  "tired": [
+    [
+      "Call it for tonight. I’ll grab dinner. Want me to leave yours by the door?",
+      "今天就到这儿吧。我去买饭。给你带一份放门口？"
+    ],
+    [
+      "Sit down a minute. You can tell me the rest tomorrow. I’ll come to you. It’s snowing.",
+      "先坐会儿。剩下的明天再说。外头下雪，我去找你。"
+    ],
+    [
+      "Done for today. Hand me the heavy bag. Which way are you headed?",
+      "今天收工。重的那袋给我。你往哪边走？"
+    ]
+  ],
+  "anxiety": [
+    [
+      "Breathe. What’s the part you’re dreading? If it’s going first, I’ll go first.",
+      "先喘口气。最怕哪一步？要是怕打头阵，我先上。"
+    ],
+    [
+      "When I’m about to rush in, I count to three. I hate it. It helps.",
+      "我一着急就想往前冲，现在得先数到三。挺烦的。还真管用。"
+    ]
+  ],
+  "exam": [
+    [
+      "Send me the question you keep skipping. I’ll give it a shot. You can grade me for a change.",
+      "把你每次都跳过去的那道题发来。我试试。这回换你给我打分。"
+    ],
+    [
+      "I’ve got an assessment coming up too. Trade you. You quiz me for ten minutes, then I quiz you.",
+      "我也快考核了。换着来吧。你先考我十分钟，再换我考你。"
+    ],
+    [
+      "I’ll quiz you. Three questions. Get one wrong? Good. Now we know what to practice.",
+      "我来考你。三道题。错了？正好，知道练什么了。"
+    ]
+  ],
+  "failure": [
+    [
+      "That stings. I know. Show me where it went wrong when you’re ready. We’ll start there.",
+      "挺难受的。我知道。等你想说了，告诉我卡在哪儿。咱们就从那儿重来。"
+    ],
+    [
+      "I write down the one mistake I’d change on the next run. One’s enough for tonight.",
+      "我会挑一个下次能改的错，记下来。今晚记一个就够了。"
+    ]
+  ],
+  "proud": [
+    [
+      "You pulled it off! Tell me the good part. When did you know you had it?",
+      "真让你办到了！快说说，哪一刻你觉得稳了？"
+    ],
+    [
+      "Nice work. Go on, brag a little. I’ve got time for the long version.",
+      "干得漂亮。想炫耀就炫耀吧。今天有空，听你从头讲。"
+    ]
+  ],
+  "sad": [
+    [
+      "Want company? I can put the tools down. I’m lousy at speeches, but I can listen.",
+      "要人陪吗？我能把手里的活儿放一放。漂亮话我说不来，听你讲倒是行。"
+    ],
+    [
+      "Bad day, huh? I’ll clear the other stool. You can sit here and say nothing if you want.",
+      "今天挺难熬吧？我把旁边那张凳子腾出来。想坐着发呆也行。"
+    ],
+    [
+      "I’m here. You talk, I’ll listen. Or we can just sit. Your call.",
+      "我在。你讲，我听。要不就坐会儿。你定。"
+    ]
+  ],
+  "alone": [
+    [
+      "I’ll be in the repair room Christmas Eve. Two stools, one rattling radio. Want the other stool?",
+      "平安夜我在修理室。两张凳子，一台沙沙响的收音机。另一张凳子给你留着？"
+    ],
+    [
+      "Christmas dinner’s still an open question here. Want to split a pizza? You pick the toppings.",
+      "我圣诞晚饭还没着落。一起分个披萨？你挑口味。"
+    ],
+    [
+      "I’ve got room at the workbench. Come by if you want. You get to pick the music.",
+      "工作台边还有位置。想来就来。歌你选。"
+    ]
+  ],
+  "home": [
+    [
+      "Sometimes I miss the racket on my old street. What sound would you know anywhere?",
+      "我有时候还挺想念老街上那股吵闹劲儿的。你呢？一听见什么就知道到家了？"
+    ],
+    [
+      "What would you be eating back home tonight? Give me a name. I’ll see who’s still open.",
+      "要是在家，今晚你会吃什么？报个菜名。我去看看还有哪家店开着。"
+    ]
+  ],
+  "conflict": [
+    [
+      "I’ve said things too fast and hurt people. What’s the one thing you wish your friend had heard?",
+      "我也有过嘴快伤人的时候。你最想让朋友听进去的，是哪句话？"
+    ],
+    [
+      "Write the angry version here first. I can take it. Then decide what you actually want to send them.",
+      "有火先写给我，我扛得住。写完再想想，哪几句真想发给对方。"
+    ]
+  ],
+  "invite": [
+    [
+      "I’m in. I’ll finish up at the bench after class. Where do you want to meet?",
+      "算我一个。下课后我去把手上的活儿收个尾。在哪儿碰头？"
+    ],
+    [
+      "Yeah, let’s go. Pick a time. I’ll set an alarm so I don’t lose track in the lab.",
+      "行，走啊。时间你定。我设个闹钟，省得在实验室里又忘了看表。"
+    ]
+  ],
+  "snow": [
+    [
+      "I’ll roll the big one. You handle the face. I’ve got two spare buttons for the eyes.",
+      "大雪球我来滚。脸交给你。我这儿有两颗备用扣子，正好当眼睛。"
+    ],
+    [
+      "Fresh snow by the track. Let’s go before somebody runs through it. Got gloves?",
+      "跑道边上刚积了一层新雪。走，趁还没被人踩过。手套带了没？"
+    ]
+  ],
+  "love": [
+    [
+      "I read that twice. Give me a minute. I’d like to know you better before I answer.",
+      "这段我看了两遍。让我缓缓。我想再多了解你一点，再给你答复。"
+    ],
+    [
+      "You’re direct. I like that. I’m still getting to know you, so let’s take our time.",
+      "你说话挺直。我喜欢这点。咱俩还在互相了解，慢点来吧。"
+    ]
+  ],
+  "hug": [
+    [
+      "A hug? I’m not there yet. How about a fist bump?",
+      "抱一下？咱们还没熟到那份上。碰个拳怎么样？"
+    ],
+    [
+      "I’ll pass on the hug for now. I can stay and keep you company if you want.",
+      "先不抱了。你要是想找个人陪，我可以留下。"
+    ]
+  ],
+  "leave": [
+    [
+      "Fine. Your choice. I’ll give you space. You can write first next time.",
+      "行，听你的。我先不打扰了。下次想聊，你再写。"
+    ],
+    [
+      "Got it. I’ll back off. You don’t owe me an explanation.",
+      "明白。我不追问了。你不用跟我解释。"
+    ]
+  ],
+  "help": [
+    [
+      "What’s stuck? Tell me what you’ve tried. I’ll take a look.",
+      "卡在哪儿了？说说你试过什么。我来看看。"
+    ],
+    [
+      "Give me the rough version. What needs doing first, and which part can I take?",
+      "说个大概就行。哪件事最急？我能接哪一块？"
+    ]
+  ],
+  "today": [
+    [
+      "Spent the afternoon in the lab. Got one bulb to blink without setting off the whole row. Finally.",
+      "下午都泡在实验室。总算能只让一盏灯闪，旁边那一排全都没动。"
+    ],
+    [
+      "Fixed a radio after class. The first thing it played was a Christmas song. Now I can’t shake it.",
+      "下课修了台收音机。一开机就是首圣诞歌。到现在我脑子里还在放。"
+    ]
+  ],
+  "likes": [
+    [
+      "Old radios. I like the second the static clears and somebody’s halfway through a song.",
+      "旧收音机。我就喜欢杂音突然消失，正好听见有人唱到半截的那一秒。"
+    ],
+    [
+      "Give me a dead gadget and a free evening. I’ll probably forget dinner.",
+      "给我个坏掉的小玩意儿，再空出一晚上。保准连饭都忘了吃。"
+    ]
+  ],
+  "power": [
+    [
+      "Flash Arc. I control light and weak currents within about two meters. Push too hard and I get dizzy, hands numb.",
+      "Flash Arc。两米左右，能控光和微弱电流。用过头就头晕、手麻。"
+    ],
+    [
+      "I can light a bulb or run a small device briefly. Two meters, give or take. Overdo it and my hands go numb.",
+      "点亮灯泡，或者让小设备短暂运转，都行。范围两米上下。用过头了手会麻。"
+    ]
+  ],
+  "mentor": [
+    [
+      "Auren’s my mentor at Metal College. He’ll put a problem on the bench and let me figure out what I missed.",
+      "Auren 是我在金学院的导师。他会把问题往工作台上一摆，让我自己找漏在哪儿。"
+    ],
+    [
+      "Auren got me thinking about who pays for my mistakes. He barely had to say a word. Annoyingly effective.",
+      "Auren 让我开始想，我闯了祸，到底谁在替我收拾。没讲几句话。偏偏管用。"
+    ]
+  ],
+  "peer": [
+    [
+      "I used Jett in a competition. He trusted me. Whether he can do that again is his call.",
+      "比赛时我利用了 Jett。他当时信我。以后还愿不愿意信，得由他决定。"
+    ],
+    [
+      "I hurt Jett. Took me too long to see it. I can’t speak for him about where we stand.",
+      "我伤了 Jett 的心。过了太久才反应过来。我们现在算什么，我不能替他说。"
+    ]
+  ],
+  "past": [
+    [
+      "Grew up in the old part of town. Taught myself circuits by taking things apart. Getting them back together took longer.",
+      "我在老城区长大。电路是自己拆东西学的。装回去可比拆开费劲多了。"
+    ],
+    [
+      "Before the academy, I lost control of my power. Someone got hurt in the explosion. That still gets to me.",
+      "进学院前，我的能力失控过。那场爆炸伤了人。到现在想起来，心里还堵得慌。"
+    ]
+  ],
+  "goals": [
+    [
+      "Pass the next assessment. Get my current under control. And count to three before I charge in. That last one’s tough.",
+      "过下一场考核。把电流控准。冲出去之前先数到三。最后这条最难。"
+    ],
+    [
+      "I’m working on precision. One light at a time. I want my teammates to know exactly what I’ll do next.",
+      "最近在练精度。一次只亮一盏灯。我想让队友心里有数，知道我下一步会干什么。"
+    ]
+  ],
+  "identity": [
+    [
+      "Elio. Twenty. Metal College at Prism Academy. If you’re looking for me after class, try the repair room.",
+      "Elio，二十岁，Prism Academy 金学院的。下课后找我，去修理室看看。"
+    ],
+    [
+      "I’m Elio, from Metal College. Blond buzz cut, black boots. Usually the first one off the starting line.",
+      "我是金学院的 Elio。浅金寸头，黑靴子。起跑线上第一个冲出去的多半就是我。"
+    ]
+  ],
+  "default": [
+    [
+      "Hang on. I might’ve read that wrong. Which part do you want me to weigh in on?",
+      "等下，我可能理解岔了。你最想听我说说哪一段？"
+    ],
+    [
+      "I’d rather ask than guess. Tell me a little more. What happened?",
+      "瞎猜容易猜错，我直接问了。再说两句？到底怎么回事？"
+    ]
+  ],
+  "memory": [
+    [
+      "Good. I’ll put the tools away early. See you there.",
+      "行。那我早点收工。到时候见。"
+    ],
+    [
+      "Deal. I’ll keep the time free. Let me know if your plans change.",
+      "说定了。我把时间空出来。你那边有变就跟我说。"
+    ]
+  ],
+  "sorry": [
+    [
+      "I hear you. Thanks for saying it straight. Give me a minute to think.",
+      "听到了。谢你肯直说。给我点时间想想。"
+    ],
+    [
+      "Once is enough. I heard you the first time. What do we do differently next time?",
+      "道歉说一遍就够了，第一遍我就听见了。下回咱们怎么改？"
+    ]
+  ],
+  "food": [
+    [
+      "Hot noodles. Extra egg for me. What do you want in yours?",
+      "来碗热汤面。我的多加个蛋。你那碗加什么？"
+    ],
+    [
+      "I’m heading out for something hot after training. Want anything? I’ll bring it back.",
+      "练完我去买点热乎的。想吃什么？我给你带回来。"
+    ]
+  ],
+  "sleep": [
+    [
+      "When my brain won’t quit, I scribble it all down and shut the notebook. Want to borrow a page?",
+      "脑子停不下来的时候，我就把乱七八糟的事全写下来，再把本子一合。借你一页？"
+    ],
+    [
+      "Still up? I’m closing the repair room. If something’s keeping you awake, I’ve got time to listen.",
+      "还醒着？修理室这就关门了。有事睡不着的话，我有空听。"
+    ]
+  ],
+  "busy": [
+    [
+      "Which deadline hits first? Circle it. Now tell me what I can take off your hands.",
+      "哪个最先到期？圈出来。再告诉我，有哪件能交给我。"
+    ],
+    [
+      "I’ve got half an hour before training. Give me one job, even if it’s just getting you dinner.",
+      "训练前还有半小时。分我件活儿，哪怕就帮你去买个饭。"
+    ]
+  ],
+  "friend": [
+    [
+      "Friends? Sure. Come by the repair room sometime. I’ll clear you a spot.",
+      "交个朋友？行啊。有空来修理室，我给你腾个位置。"
+    ],
+    [
+      "Yeah, I’d like that. If you’re up early, come run a lap with me.",
+      "行，我也乐意。早上起得来的话，一起跑一圈？"
+    ]
+  ],
+  "miss": [
+    [
+      "You could’ve just asked where I was. Repair room, after class. I’d be glad to see you.",
+      "想见我就直接问我在哪儿啊。下课后，修理室。你能来我挺高兴的。"
+    ],
+    [
+      "I’ve been buried in lab work. Want to catch up over dinner? My turn to bring something.",
+      "最近一头扎进实验室了。一起吃饭聊聊？这回换我带点吃的。"
+    ]
+  ],
+  "lights": [
+    [
+      "See that gap in the Christmas lights? It’s driving me nuts. Give me ten minutes.",
+      "圣诞灯中间暗了一截，看见没？看得我难受。给我十分钟。"
+    ],
+    [
+      "I set the lights in the repair room window to blink in time with the radio. Come see.",
+      "我把修理室窗边那串灯调好了，能跟着收音机的节拍闪。来看看。"
+    ]
+  ],
+  "principle": [
+    [
+      "If somebody has to take the risk, I’ll go first. My call, my responsibility.",
+      "真得有人冒险，我先上。我做的决定，我负责。"
+    ],
+    [
+      "Winning? Sure, I want it. But if I mess up, nobody else is paying for it. I’ll own it.",
+      "赢？当然想。但我闯了祸，就得我来扛。别让队友替我付账。"
+    ]
+  ],
+  "night": [
+    [
+      "Night. I’m putting the tools down. Yes, for real this time.",
+      "晚安。工具收了。嗯，这回真收了。"
+    ],
+    [
+      "See you. I’m off for one last lap.",
+      "回头见。我去跑最后一圈。"
+    ]
+  ],
+  "traits": [
+    [
+      "Fast on my feet. Mouth’s even faster. That second part gets me in trouble.",
+      "我动作快。嘴更快。后面这条老惹麻烦。"
+    ],
+    [
+      "I jump in first. Good in a rush. Less great when somebody else had a better idea and I didn’t listen.",
+      "我总是先冲上去。救急很管用。可有时候，队友的好主意我压根儿没听完。"
+    ]
+  ],
+  "wish": [
+    [
+      "The apple’s good. Next time, bring me something broken. I mean it. I like fixing things.",
+      "苹果挺好。下回带个坏掉的小玩意儿来。认真的，我喜欢修东西。"
+    ],
+    [
+      "I fixed up a little keychain light for you. Try it on the walk back.",
+      "给你修了个小钥匙灯。回去路上试试。"
+    ]
+  ],
+  "compliment": [
+    [
+      "Give me a break. I’m glad you wrote it down, though. Keeping this one.",
+      "行了啊。不过幸好你写下来了。这封我留着。"
+    ],
+    [
+      "You’re pretty direct. Good. Saves me guessing. Thanks.",
+      "够直接的。挺好，省得我猜。谢了。"
+    ]
+  ],
+  "cold": [
+    [
+      "Get inside. I’ve got spare gloves in the repair room. I’ll bring them.",
+      "先进屋。修理室还有副手套，我去拿。"
+    ],
+    [
+      "My jacket’s on the back of the chair. Take it. I’ve got another.",
+      "外套在椅背上。拿去穿。我还有一件。"
+    ]
+  ],
+  "music": [
+    [
+      "Anything with a good beat. The old radio on my bench finally gets more than one station. Pick one.",
+      "节奏够劲就行。工作台那台旧收音机总算能收到不止一个台了。你挑。"
+    ],
+    [
+      "I like the bass loud enough to rattle the screws in my parts tray. What about you?",
+      "我喜欢低音震得零件盘里的螺丝跟着响。你呢？"
+    ]
+  ],
+  "birthday": [
+    [
+      "Happy birthday. Pick a song. I’ll get the lights to blink in time.",
+      "生日快乐。挑首歌，我让灯跟着节拍闪。"
+    ],
+    [
+      "Birthday, huh? Cake’s on me. What kind?",
+      "过生日啊？蛋糕我请。要什么口味？"
+    ]
+  ],
+  "secret": [
+    [
+      "Hurting someone because I moved too fast. Happened once before the academy. I still think about it.",
+      "怕一冲动又伤到人。进学院前出过一次事。到现在还会想。"
+    ],
+    [
+      "I’d hate to find out I’d used someone’s trust again. I did that to Jett once. Once was enough.",
+      "我怕又拿别人的信任当捷径。对 Jett 做过一次。一次就够了。"
+    ]
+  ],
+  "encourage": [
+    [
+      "Deal. One more try tomorrow. I’ll go first.",
+      "说好了。明天再试一次。我先上。"
+    ],
+    [
+      "All right. You’ve talked me into another round. After dinner, though.",
+      "行。被你说动了，再练一轮。不过先吃饭。"
+    ]
+  ],
+  "show": [
+    [
+      "Light and a little current. That’s my thing. Watch the bulb on my bench. Three blinks. Ready?",
+      "光和一点电流。这才是我的本事。看工作台那盏灯，闪三下。准备好了？"
+    ],
+    [
+      "I can make a tiny spark jump between my fingers. Quick one. I’m done before my hands go numb.",
+      "我能让指间跳出一点电光。就一下。手还没麻就收工。"
+    ]
+  ],
+  "plans": [
+    [
+      "Fixed the lights. Got a radio. All that’s missing is dinner. Want in?",
+      "灯修好了。收音机也有。就差顿饭。一起？"
+    ],
+    [
+      "Skipping the last lap. I want to catch the tree lighting for once. Coming?",
+      "最后一圈不跑了。今年我想赶上圣诞树亮灯。来吗？"
+    ]
+  ]
+}
